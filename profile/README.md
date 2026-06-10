@@ -12,13 +12,13 @@
 
 ## What lives here
 
-This is our open-source shelf. Tools we built for ourselves and decided to give away — firmware utilities, configs, scripts, and the occasional experiment that escaped the lab.
+Our open-source work — firmware utilities, configs, scripts, and experiments from the lab. We build these tools to make our own products better, and we publish the ones worth sharing.
 
-Everything here is free to use. If something saves you an afternoon, that's the point.
+If something here saves you an afternoon, that's the point.
 
 ## Products
 
-- **[Code One](https://atrivocode.com)** — a mechanical keyboard designed for people who type for a living. Hot-swappable, tri-mode, built with opinionated defaults.
+- **[Code One](https://atrivocode.com)** — a mechanical keyboard designed for people who type for a living. Hot-swappable, built with opinionated defaults.
 
 More on the bench at [atrivolabs.com](https://atrivolabs.com).
 
